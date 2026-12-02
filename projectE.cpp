@@ -10,7 +10,7 @@ using namespace std;
 
 
 int main() {
-
+    cout << "For project Purposes enter "1" for username and password\n";
     cout << "Enter UserName: ";
     string username, password;
     cin >> username;
